@@ -24,8 +24,6 @@ We will be using the LOOMO Robot in order to traverse the field. We will have a 
 ## Initial Design:
 A LOOMO Robot will be used to navigate a  piece of land to detect metals and the robot will be controlled by a mobile phone. The LOOMO Robot will have a breadboard attached under it which will have several components connected to it. The metal detector, which is a different circuit will have a wire coming out of it which is the indicator of whether there is a metal detected or not (the wire will have a logic of either 1 (metal detected) or 0 (no metal detected). The wire will be connected to the Nucleo board to read whether there is a metal detected or not. The Nucleo board will then use this information to do two things, it will turn on a buzzer to indicate a metal is found. The next step is getting the current location of the detected metal using the GPS module then the Nucleo Board will send the coordinates to the mobile phone using the UART to Bluetooth bridge. 
 ## Block Diagram:
-![](Block Diagram.png)
-
- 
+![](https://drive.google.com/file/d/1Cvt8tOX1mH5L8LmVol1Dovr1VbF_C2yd/view?usp=sharing) 
 
 
