@@ -7,7 +7,6 @@ We will be using the LOOMO Robot in order to traverse the field. We will have a 
 ## Software Requirements:
 1. CubeMX
 2. Keil uVision
-3. Arduino IDE
 ## Hardware Requirements:
 1. Microcontroller (STM32L432KCU6)
 2. Metal Detector sensor
