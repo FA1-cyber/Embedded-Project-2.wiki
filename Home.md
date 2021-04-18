@@ -1,0 +1,31 @@
+# Minedetector
+
+## Project Description:
+The aim of this project is to use a robot that would traverse a field and while traversing it would detect if there are any mines in that field. After detecting the existence of a mine, it will send the current location to a mobile phone and continue traversing the rest of the field until it is done. This can be utilized in areas where lots of mines were planted during a time of war, but were never taken out. 
+How it works:
+We will be using the LOOMO Robot in order to traverse the field. We will have a metal detector sensor connected to a lower area of the robot to make it closest to the ground. When the metal detector senses a metal, it will send a signal to the microcontroller. The Microcontroller will then get the current location from the GPS module and send it to the designated mobile phone using a bluetooth module. In addition, the Microcontroller will sound a buzzer for further warning of a mine. The LOOMO robot will be manually controlled by another mobile phone. 
+## Software Requirements:
+CubeMX
+Keil uVision
+Arduino IDE
+## Hardware Requirements:
+Microcontroller (STM32L432KCU6)
+Metal Detector sensor
+GPS Module
+Robot/Car
+Buzzer
+Wires
+Breadboard
+Phone
+Bluetooth module (UART to Bluetooth Bridge)
+
+
+
+## Initial Design:
+A LOOMO Robot will be used to navigate a  piece of land to detect metals and the robot will be controlled by a mobile phone. The LOOMO Robot will have a breadboard attached under it which will have several components connected to it. The metal detector, which is a different circuit will have a wire coming out of it which is the indicator of whether there is a metal detected or not (the wire will have a logic of either 1 (metal detected) or 0 (no metal detected). The wire will be connected to the Nucleo board to read whether there is a metal detected or not. The Nucleo board will then use this information to do two things, it will turn on a buzzer to indicate a metal is found. The next step is getting the current location of the detected metal using the GPS module then the Nucleo Board will send the coordinates to the mobile phone using the UART to Bluetooth bridge. 
+## Block Diagram:
+
+
+ 
+
+
