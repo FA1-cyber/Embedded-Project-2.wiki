@@ -5,19 +5,19 @@ The aim of this project is to use a robot that would traverse a field and while 
 How it works:
 We will be using the LOOMO Robot in order to traverse the field. We will have a metal detector sensor connected to a lower area of the robot to make it closest to the ground. When the metal detector senses a metal, it will send a signal to the microcontroller. The Microcontroller will then get the current location from the GPS module and send it to the designated mobile phone using a bluetooth module. In addition, the Microcontroller will sound a buzzer for further warning of a mine. The LOOMO robot will be manually controlled by another mobile phone. 
 ## Software Requirements:
-CubeMX
-Keil uVision
-Arduino IDE
+1. CubeMX
+2. Keil uVision
+3. Arduino IDE
 ## Hardware Requirements:
-Microcontroller (STM32L432KCU6)
-Metal Detector sensor
-GPS Module
-Robot/Car
-Buzzer
-Wires
-Breadboard
-Phone
-Bluetooth module (UART to Bluetooth Bridge)
+1. Microcontroller (STM32L432KCU6)
+2. Metal Detector sensor
+3. GPS Module
+4. Robot/Car
+5. Buzzer
+6. Wires
+7. Breadboard
+8. Phone
+9. Bluetooth module (UART to Bluetooth Bridge)
 
 
 
