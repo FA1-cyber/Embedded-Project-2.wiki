@@ -1,4 +1,4 @@
-# Minedetector
+**# Mine Detector**
 
 ## Project Description:
 The aim of this project is to use a robot that would traverse a field and while traversing it would detect if there are any mines in that field. After detecting the existence of a mine, it will send the current location to a mobile phone and continue traversing the rest of the field until it is done. This can be utilized in areas where lots of mines were planted during a time of war, but were never taken out. 
