@@ -25,3 +25,6 @@ A LOOMO Robot will be used to navigate a  piece of land to detect metals and the
 ## Block Diagram:
 ![Block Diagram (1)](https://user-images.githubusercontent.com/58788527/115162028-528bbb00-a0a1-11eb-8afc-6e03ed5800e4.png)
 
+## Project Description Video:
+https://drive.google.com/file/d/17FALKoZjGOPYIMrTXOBjxfTtTVREsEOV/view?usp=sharing
+
