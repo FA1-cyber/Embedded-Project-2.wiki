@@ -1,9 +1,9 @@
 # Mine Detector
 
 ## Project Description:
-The aim of this project is to use a robot that would traverse a field and while traversing it would detect if there are any mines in that field. After detecting the existence of a mine, it will send the current location to a mobile phone and continue traversing the rest of the field until it is done. This can be utilized in areas where lots of mines were planted during a time of war, but were never taken out. 
+The aim of this project is to use a robot that would traverse a field and while traversing it would detect if there are any mines in that field in the range of 40 cm. After detecting the existence of a mine, it will send the current location to a mobile phone; thus marking that location as unsafe. Afterwards, it would continue traversing the rest of the field until it is done. This mine detector can be utilized in areas where lots of mines were planted during a time of war, but were never taken out until our day. 
 ### How it works:
-We will be using the LOOMO Robot in order to traverse the field. We will have a metal detector sensor connected to a lower area of the robot to make it closest to the ground. When the metal detector senses a metal, it will send a signal to the microcontroller. The Microcontroller will then get the current location from the GPS module and send it to the designated mobile phone using a bluetooth module. In addition, the Microcontroller will sound a buzzer for further warning of a mine. The LOOMO robot will be manually controlled by another mobile phone. 
+We will be using the LOOMO Robot in order to traverse the field. We will have a metal detector sensor connected to a lower area of the robot to make it closest to the ground. When the metal detector senses a metal, it will send a signal to the microcontroller. The Microcontroller will then get the current location from the GPS module and send it to the designated mobile phone using a Bluetooth module. In addition, the Microcontroller will sound a buzzer for further warning of a mine. The LOOMO robot will be manually controlled by another mobile phone. 
 ## Software Requirements:
 1. CubeMX
 2. Keil uVision
