@@ -7,8 +7,6 @@ We will be using the LOOMO Robot in order to traverse the field. We will have a 
 ## Software Requirements:
 1. CubeMX
 2. Keil uVision
-1. CubeMX
-2. Keil uVision
 3. Android Application called Serial Bluetooth Terminal
 ## Hardware Requirements:
 1. Microcontroller (STM32L432KCU6)
