@@ -18,9 +18,8 @@ Its picture: <br> ![](http://www.innovativeelectronics.com/images/img_prod/prod_
 5. Wires
 6. Breadboard
 7. Android Phone
-9. Bluetooth module (UART to Bluetooth Bridge)
-
-
+9. Bluetooth module (UART to Bluetooth Bridge): Used to send the coordinates of of the metal detected to the mobile phone by the use of an application (Serial Bluetooth Terminal) which connects the mobile phone to the module. We used the HM-10 module in our implementation.
+Its picture: <br> ![](https://nettigo.eu/system/images/2944/original.JPG?1532525047)
 
 ## Initial Design (1st prototype):
 For the first prototype, we were not able to operate the LOOMO Robot in order to traverse the field, however, we hope to operate it by the time of the final submission. Our implementation for this prototype has a metal detector sensor connected to a 12 V battery. A signal is taken from this sensor ( 1 or 0) indicating the presence of a metal or not and it is connected to a GPIO Input Pin on the STM32 microcontroller. When the metal detector senses a metal, a buzzer is triggered and a signal to the microcontroller. Based on this signal, the Microcontroller will then get the current location from the GPS module and its antenna which uses 3 or more satellites to acquire the location and sends it to the designated mobile phone using a Bluetooth module. We downloaded an Android application called Serial Bluetooth Terminal in order to be able to see the location on the phone. This is done by connecting the GPS module to UART1 in order to receive the location and UART2 to transmit the location to the mobile phone. 
