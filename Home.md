@@ -28,7 +28,7 @@ For the first prototype, we were not able to operate the LOOMO Robot in order to
 USART1_RX and USART1_TX are used for receiving the coordinates from the GPS module
 USART2_RX and USART2_TX are used to transmit the coordinates to the mobile phone using the Bluetooth module
 GPIO_Input is used to get a value from the metal sensor to check whether a metal is detected or not (1 - metal detected, 0 - no metal)
-![](https://drive.google.com/file/d/1steU1Vv7ZO_chwA7Wr9h4wtD2ooD69ww/view?usp=sharing)
+https://drive.google.com/file/d/1steU1Vv7ZO_chwA7Wr9h4wtD2ooD69ww/view?usp=sharing
 
 
 ## Technical challenges
