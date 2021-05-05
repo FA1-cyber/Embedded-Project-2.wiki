@@ -12,7 +12,7 @@ We will be using the LOOMO Robot in order to traverse the field. We will have a 
 3. Android Application called Serial Bluetooth Terminal
 ## Hardware Requirements:
 1. Microcontroller (STM32L432KCU6)
-2. Metal Detector sensor (
+2. Metal Detector sensor 
 3. GPS Module (RXM-SG GPS Module w/Ext Antenna (#28505)
 4. Buzzer
 5. Wires
@@ -23,9 +23,9 @@ We will be using the LOOMO Robot in order to traverse the field. We will have a 
 
 
 ## Initial Design:
-For the first prototype, we were not able to operate the LOOMO Robot in order to traverse the field, however, we will operate by the time of the final submission. Our implementation for this prototype has a metal detector sensor connected to a 12 V battery. A signal is taken from this sensor ( 1 or 0) indicating the presence of a metal or not and it is connected to a GPIO Input Pin on the STM32 microcontroller. When the metal detector senses a metal, a buzzer is triggered and a signal to the microcontroller. Based on this signal, the Microcontroller will then get the current location from the GPS module and send it to the designated mobile phone using a Bluetooth module. This is done by connecting the GPS module to UART1 in order to receive the location and UART2 to transmit the location to the mobile phone. 
+For the first prototype, we were not able to operate the LOOMO Robot in order to traverse the field, however, we will operate by the time of the final submission. Our implementation for this prototype has a metal detector sensor connected to a 12 V battery. A signal is taken from this sensor ( 1 or 0) indicating the presence of a metal or not and it is connected to a GPIO Input Pin on the STM32 microcontroller. When the metal detector senses a metal, a buzzer is triggered and a signal to the microcontroller. Based on this signal, the Microcontroller will then get the current location from the GPS module and send it to the designated mobile phone using a Bluetooth module. We downloaded an Android application called Serial Bluetooth Terminal in order to be able to see the location on the phone. This is done by connecting the GPS module to UART1 in order to receive the location and UART2 to transmit the location to the mobile phone. 
 ## Block Diagram:
-![Block Diagram (1)] ![](file:///C:/Users/Bassel/Desktop/prototype%20block.png)
+![Block Diagram (1)] ![](https://drive.google.com/file/d/1L8RX38MQEqVZyCdHmSMh2jF81ZyUehWg/view?usp=sharing)
 
 ## Project Description Video:
 
