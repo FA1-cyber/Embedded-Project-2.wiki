@@ -34,6 +34,6 @@ Our metal sensor works best when its connected to a power source thats between 9
 ## Block Diagram:
 https://drive.google.com/file/d/1L8RX38MQEqVZyCdHmSMh2jF81ZyUehWg/view?usp=sharing 
 
-## Project Description Video:
+## Project Prototype Video:
 https://drive.google.com/file/d/1qWX9UHMXGOloJEWX9RHMugyQMy2w_mY2/view?resourcekey
 
