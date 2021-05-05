@@ -22,6 +22,14 @@ We will be using the LOOMO Robot in order to traverse the field. We will have a 
 
 ## Initial Design (1st prototype):
 For the first prototype, we were not able to operate the LOOMO Robot in order to traverse the field, however, we hope to operate it by the time of the final submission. Our implementation for this prototype has a metal detector sensor connected to a 12 V battery. A signal is taken from this sensor ( 1 or 0) indicating the presence of a metal or not and it is connected to a GPIO Input Pin on the STM32 microcontroller. When the metal detector senses a metal, a buzzer is triggered and a signal to the microcontroller. Based on this signal, the Microcontroller will then get the current location from the GPS module and its antenna which uses 3 or more satellites to acquire the location and sends it to the designated mobile phone using a Bluetooth module. We downloaded an Android application called Serial Bluetooth Terminal in order to be able to see the location on the phone. This is done by connecting the GPS module to UART1 in order to receive the location and UART2 to transmit the location to the mobile phone. 
+
+## Technical challenges
+--GPS Module
+We initially planned on using the Ublox NEO-6m GPS Module, however, after several testings and trials, we found out that the GPS module that we bought was defective so we had to get another GPS module from the lab.
+--Metal sensor power source
+Our metal sensor works best when its connected to a power source thats between 9 V and 12V and we could not find a single power source that gives such voltage (even though there are 9V batteries but we found out after testing that the sensor works best at 12V). Thus, we welded together a 9V battery and two 1.5V batteries in series.
+--Finally, we had trouble connecting and controlling the LOOMO via the application so we will try to deploy code on the robot by making it operate in developer mode; thus, automatically traversing the field. 
+
 ## Block Diagram:
 https://drive.google.com/file/d/1L8RX38MQEqVZyCdHmSMh2jF81ZyUehWg/view?usp=sharing 
 
