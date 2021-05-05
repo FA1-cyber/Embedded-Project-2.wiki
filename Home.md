@@ -13,6 +13,7 @@ We will be using the LOOMO Robot in order to traverse the field. We will have a 
 2. Metal Detector sensor: Works by a magnetic field being created around the coil. Whenever the magnetic field is interrupted by a metal, a signal is sent back indicating a metal is detected. 
 Its picture: ![](https://cdn.shopify.com/s/files/1/0672/9409/products/metal_sensor_large_8ee7dd0e-3bfc-4587-8c52-1ca3972a393e.jpg?v=1429096423)
 3. GPS Module (RXM-SG GPS Module w/Ext Antenna (#28505): Uses the external antenna to acquire and lock 3 or more satellites to provide the current position.
+Its picture: ![](http://www.innovativeelectronics.com/images/img_prod/prod_242/rxm_sg_gps.jpg)
 4. Buzzer
 5. Wires
 6. Breadboard
