@@ -48,7 +48,7 @@ We initially planned on using the Ublox NEO-6m GPS Module, however, after severa
 ### Metal sensor power source
 Our metal sensor works best when it's connected to a power source that's between 9 V and 12V and we could not find a single power source that gives such voltage (even though there are 9V batteries but we found out after testing that the sensor works best at 12V). Thus, we welded together a 9V battery and two 1.5V batteries in series. <br>
 ### LOOMO
-Finally, we had trouble connecting and controlling the LOOMO via the application so we will try to deploy code on the robot by making it operate in developer mode; thus, automatically traversing the field. 
+Finally, in the beginning we had trouble connecting and controlling the LOOMO via the application. We overcame that by writing an application ourselves on Android Studio and deploying that application on LOOMO. The application we coded helps us control the motion of the LOOMO via voice command.
 
 ## Possible upgrades:
 There are ways to improve on our project, but we could not implement them due to the time and resource constraints. For example, having a coil that is as wide as the LOOMO itself in order to make sure that the LOOMO is 100% protected. 
