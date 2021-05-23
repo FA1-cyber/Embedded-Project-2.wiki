@@ -42,7 +42,7 @@ SYS set to Serial Wire. <br>
 Picture of the configuration: https://drive.google.com/file/d/1steU1Vv7ZO_chwA7Wr9h4wtD2ooD69ww/view?usp=sharing
 
 
-## Technical challenges
+## Technical challenges and how we overcame them
 ### GPS Module
 We initially planned on using the Ublox NEO-6m GPS Module, however, after several testings and trials, we found out that the GPS module that we bought was defective so we had to get another GPS module from the lab. <br>
 ### Metal sensor power source
