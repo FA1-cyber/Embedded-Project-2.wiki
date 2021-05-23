@@ -51,7 +51,7 @@ Our metal sensor works best when it's connected to a power source that's between
 Finally, in the beginning we had trouble connecting and controlling the LOOMO via the application. We overcame that by writing an application ourselves on Android Studio and deploying that application on LOOMO. The application we coded helps us control the motion of the LOOMO via voice command.
 
 ## Testing Limitations:
-Due to metal being present under the ground, we decreased the sensitivity of the metal sensor to ensure that the metal beneath the ground is not detected, we then used the Dagu Thumper as our test because it had a relatively high height and could be detected by the metal sensor.
+Due to metal being present under the ground (wires and pipes), we decreased the sensitivity of the metal sensor to ensure that the metal beneath the ground is not detected, we then used the Dagu Thumper as our test because it had a relatively high height and could be detected by the metal sensor.
 ## Possible Upgrades:
 There are ways to improve on our project, but we could not implement them due to the time and resource constraints. For example, having a coil that is as wide as the LOOMO itself in order to make sure that the LOOMO is 100% protected. 
 
