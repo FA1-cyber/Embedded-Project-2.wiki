@@ -67,5 +67,4 @@ https://drive.google.com/file/d/1qWX9UHMXGOloJEWX9RHMugyQMy2w_mY2/view?resourcek
 https://drive.google.com/file/d/1unqwvTUAAfQ9kOfLiNdyAANT1dk96CVH/view?usp=sharing
 
 ## Final Block Diagram
-https://imgur.com/zxnYV3l
-
+![Final_Prototype](https://user-images.githubusercontent.com/58788527/119273716-785e2f80-bc0c-11eb-8185-120f86dacd2b.png)
