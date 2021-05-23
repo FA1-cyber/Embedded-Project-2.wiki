@@ -29,7 +29,8 @@ For the first prototype, we were not able to operate the LOOMO Robot in order to
 
 ## Final Design:
 The STM configurations and keil code that were implemented in the prototype were not changed, as they implemented the required functionality fully. However, in order to control the motion of the LOOMO we needed to code it using Android Studio. Our LOOMO’s motion is controlled remotely via voice command. We mounted a speaker on it and we connect to that speaker via Bluetooth from a mobile phone and play the command we want it to execute. The LOOMO recognizes the command as it detects it from the speaker and executes it. The commands that we have implanted are: “move forward”, “turn right/left” (turn in that direction and move forward), “rotate right/left” (rotate in that direction, but stay in place) and “move backward” (turn around a 180 degree and move forward). In addition, for the safety of the LOOMO and to prevent the metal detector from detecting the LOOMO by mistake, we mounted a piece of wood on the LOOMO and the metal detector coil is laid at the end of it. That way the system would detect a mine before it gets close to it and prevents its explosion. 
-![All](https://user-images.githubusercontent.com/58788527/119272278-79d82980-bc05-11eb-9596-9b0709b0c269.jpg)
+
+![All](https://user-images.githubusercontent.com/58788527/119272403-f0752700-bc05-11eb-8e82-01028f8737f1.jpg)
 
 
 ### CubeMX Configurations: <br>
