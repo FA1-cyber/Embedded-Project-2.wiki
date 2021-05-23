@@ -50,6 +50,9 @@ Our metal sensor works best when it's connected to a power source that's between
 ### LOOMO
 Finally, we had trouble connecting and controlling the LOOMO via the application so we will try to deploy code on the robot by making it operate in developer mode; thus, automatically traversing the field. 
 
+## Possible upgrades:
+There are ways to improve on our project, but we could not implement them due to the time and resource constraints. For example, having a coil that is as wide as the LOOMO itself in order to make sure that the LOOMO is 100% protected. 
+
 ## Block Diagram:
 https://drive.google.com/file/d/1L8RX38MQEqVZyCdHmSMh2jF81ZyUehWg/view?usp=sharing 
 
