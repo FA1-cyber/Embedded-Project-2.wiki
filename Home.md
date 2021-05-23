@@ -66,3 +66,6 @@ https://drive.google.com/file/d/1qWX9UHMXGOloJEWX9RHMugyQMy2w_mY2/view?resourcek
 ## Final Prototype Video
 https://drive.google.com/file/d/1unqwvTUAAfQ9kOfLiNdyAANT1dk96CVH/view?usp=sharing
 
+## Final Block Diagram
+https://imgur.com/zxnYV3l
+
